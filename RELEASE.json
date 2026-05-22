@@ -1,0 +1,38 @@
+{
+  "toolVersion": "1.0.17",
+  "releaseDate": "2026-05-22",
+  "releaseChannel": "stable",
+  "domain": "omdp39.io",
+  "canonicalDomain": "https://omdp39.io",
+  "omdp39ShareFormat": "v1",
+  "shareFormatVersion": 1,
+  "checksum": "22-bit truncated HMAC-SHA256 with public DP39 domain key; error detection, not authentication",
+  "base24": "Rev 3.0 (alphabet 0123456789ABCDEFGHJKMNPR; Q not used)",
+  "offlineArtifact": {
+    "path": "downloads/omdp39-tool-v1.0.17-offline.html",
+    "legacyPath": "downloads/omdp39-tool-offline.html",
+    "sha256": "3b1f5927d0a3995edc22676b60871dcf970841286e428bdc4c9bdad7f2bb073c",
+    "sizeBytes": 4988517
+  },
+  "signature": {
+    "status": "signed",
+    "type": "minisign",
+    "publicKeyId": "CE619AFD07776B55",
+    "planned": "PGP or minisign release signatures and a persistent public signing key"
+  },
+  "source": {
+    "gitTag": "v1.0.17",
+    "commit": "pending",
+    "reproducibleBuild": "pending"
+  },
+  "documentation": {
+    "security": "SECURITY.md",
+    "specification": "docs/specification.md",
+    "limitations": "docs/known-limitations.md"
+  },
+  "notes": "v1.0.17 features the completely self-contained offline HTML tool with the Go WASM runtime embedded as Base64. This enables secure, high-performance offline share generation and secret recovery directly inside a standalone file, fully signed and verifiable using minisign.",
+  "productName": "OmegaShares",
+  "siteVersion": "1.0.17",
+  "infoPage": "omdp39.html",
+  "releaseVersion": "1.0.17"
+}

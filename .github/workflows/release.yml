@@ -1,0 +1,49 @@
+name: Release Verification Assets
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Create GitHub Release
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Create Release and Upload Assets
+        uses: softprops/action-gh-release@v2
+        with:
+          name: OMDP39 Tool ${{ github.ref_name }}
+          draft: false
+          prerelease: false
+          files: |
+            downloads/omdp39-tool-${{ github.ref_name }}-offline.html
+            downloads/omdp39-tool-${{ github.ref_name }}-offline.sha256.txt
+            downloads/omdp39-tool-${{ github.ref_name }}-offline.html.minisig
+            omdp39-release-signing.pub
+            RELEASE.json
+            RELEASE_HASHES.sha256
+          body: |
+            ## OMDP39 Standalone Offline Tool Release ${{ github.ref_name }}
+
+            This release features the completely self-contained offline HTML tool with the Go WASM runtime embedded as Base64. This enables secure, high-performance offline share generation and secret recovery directly inside a standalone file, fully signed and verifiable using minisign.
+
+            ### Cryptographic Verification
+
+            #### SHA-256 Checksum:
+            To verify the integrity of the offline tool:
+            ```bash
+            shasum -a 256 -c omdp39-tool-${{ github.ref_name }}-offline.sha256.txt
+            ```
+
+            #### Minisign Signature:
+            To verify the authenticity of the offline tool against our public signing key `omdp39-release-signing.pub`:
+            ```bash
+            minisign -Vm omdp39-tool-${{ github.ref_name }}-offline.html -p omdp39-release-signing.pub
+            ```

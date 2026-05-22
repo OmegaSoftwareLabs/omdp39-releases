@@ -1,0 +1,6 @@
+# Security: Never commit private keys, credentials, or server details
+PRIVATE_DO_NOT_UPLOAD/
+
+# System files
+.DS_Store
+Thumbs.db

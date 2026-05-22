@@ -1,0 +1,27 @@
+{
+  "scheme": "OMDP39 Shamir's Secret Sharing over GF(211)",
+  "threshold": {
+    "n": 3,
+    "t": 2
+  },
+  "testVectors": [
+    {
+      "description": "BIP39 12-word mnemonic secret recovery test case",
+      "secretMnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
+      "shares": [
+        {
+          "index": 1,
+          "words": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about check"
+        },
+        {
+          "index": 2,
+          "words": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about grid"
+        },
+        {
+          "index": 3,
+          "words": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about major"
+        }
+      ]
+    }
+  ]
+}
