@@ -29,9 +29,9 @@ To maximize security and protect key internal logic:
 
 For optimal security, **never execute secret splits or reconstructions on a device connected to the Internet.**
 
-- **Latest Stable Standalone Tool**: [downloads/omdp39-tool-v1.0.17-offline.html](downloads/omdp39-tool-v1.0.17-offline.html)
-- **SHA-256 Checksum**: [downloads/omdp39-tool-v1.0.17-offline.sha256.txt](downloads/omdp39-tool-v1.0.17-offline.sha256.txt)
-- **Minisign Cryptographic Signature**: [downloads/omdp39-tool-v1.0.17-offline.html.minisig](downloads/omdp39-tool-v1.0.17-offline.html.minisig)
+- **Latest Stable Standalone Tool**: [downloads/omdp39-tool-v1.0.17-offline.html](downloads/omdp39-tool-v1.0.25-offline.html)
+- **SHA-256 Checksum**: [downloads/omdp39-tool-v1.0.17-offline.sha256.txt](downloads/omdp39-tool-v1.0.25-offline.sha256.txt)
+- **Minisign Cryptographic Signature**: [downloads/omdp39-tool-v1.0.17-offline.html.minisig](downloads/omdp39-tool-v1.0.25-offline.html.minisig)
 - **Public Signing Key**: [omdp39-release-signing.pub](omdp39-release-signing.pub)
 
 ---
@@ -49,9 +49,9 @@ For detailed step-by-step terminal commands across macOS, Linux, and Windows, pl
 ```
 omdp39-releases/
 ├── downloads/                  # Official signed release downloads
-│   ├── omdp39-tool-v1.0.17-offline.html        # Standalone, completely inlined offline HTML tool
-│   ├── omdp39-tool-v1.0.17-offline.sha256.txt  # SHA-256 relative path checksum file
-│   └── omdp39-tool-v1.0.17-offline.html.minisig # Minisign cryptographic signature
+│   ├── omdp39-tool-v1.0.25-offline.html        # Standalone, completely inlined offline HTML tool
+│   ├── omdp39-tool-v1.0.25-offline.sha256.txt  # SHA-256 relative path checksum file
+│   └── omdp39-tool-v1.0.25-offline.html.minisig # Minisign cryptographic signature
 ├── test-vectors/               # Standard protocol test vectors for developers
 │   ├── base24.json             # Base24 alphabet mapping and conversion tests
 │   └── recovery.json           # Shamir's Secret Sharing split & recovery vectors
