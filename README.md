@@ -29,9 +29,9 @@ To maximize security and protect key internal logic:
 
 For optimal security, **never execute secret splits or reconstructions on a device connected to the Internet.**
 
-- **Latest Stable Standalone Tool**: [downloads/omdp39-tool-v1.0.17-offline.html](downloads/omdp39-tool-v1.0.25-offline.html)
-- **SHA-256 Checksum**: [downloads/omdp39-tool-v1.0.17-offline.sha256.txt](downloads/omdp39-tool-v1.0.25-offline.sha256.txt)
-- **Minisign Cryptographic Signature**: [downloads/omdp39-tool-v1.0.17-offline.html.minisig](downloads/omdp39-tool-v1.0.25-offline.html.minisig)
+- **Latest Stable Standalone Tool**: [downloads/omdp39-tool-v1.0.25-offline.html](downloads/omdp39-tool-v1.0.25-offline.html)
+- **SHA-256 Checksum**: [downloads/omdp39-tool-v1.0.25-offline.sha256.txt](downloads/omdp39-tool-v1.0.25-offline.sha256.txt)
+- **Minisign Cryptographic Signature**: [downloads/omdp39-tool-v1.0.25-offline.html.minisig](downloads/omdp39-tool-v1.0.25-offline.html.minisig)
 - **Public Signing Key**: [omdp39-release-signing.pub](omdp39-release-signing.pub)
 
 ---
