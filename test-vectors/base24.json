@@ -1,21 +1,28 @@
 {
+  "name": "OMDP39 Base24 public test vectors",
+  "version": "1.0.24",
   "alphabet": "0123456789ABCDEFGHJKMNPR",
-  "excluded": ["Q", "I", "L", "O", "S", "U", "V", "W", "X", "Y", "Z"],
-  "testVectors": [
+  "qUsed": false,
+  "invalidCharacters": [
+    "I",
+    "L",
+    "O",
+    "Q"
+  ],
+  "notes": [
+    "Q is not part of the OMDP39 Base24 alphabet.",
+    "I, L and O are excluded to reduce visual ambiguity.",
+    "S-Z are not used either."
+  ],
+  "vectors": [
     {
-      "description": "Single zero byte",
-      "hex": "00",
-      "base24": "0"
-    },
-    {
-      "description": "Standard 32-bit integer",
-      "hex": "deadbeef",
-      "base24": "A4E8M7R"
-    },
-    {
-      "description": "Entropy representation 128-bit",
-      "hex": "00000000000000000000000000000000",
-      "base24": "0000000000000000000000000"
+      "name": "33-word OMDP39 share to Base24 roundtrip",
+      "shareWords": "celery wheat keep vague army muffin mean robot thumb fly zebra trophy royal enemy turn benefit decorate aerobic client abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon",
+      "base24": "0RE7ENH1PGH5NE72A7N0F1NPD6F9KN403DHGEJ9K62741ARJ8KE2FP2P8GJ71606M5MN59C8N6NABA1NGK09G6KB2B6HDR70",
+      "base24Grouped": "0RE7 ENH1 PGH5 NE72 A7N0 F1NP D6F9 KN40 3DHG EJ9K 6274 1ARJ 8KE2 FP2P 8GJ7 1606 M5MN 59C8 N6NA BA1N GK09 G6KB 2B6H DR70",
+      "expectedWordCount": 33,
+      "expectedBase24Length": 96,
+      "mustNotContain": "Q"
     }
   ]
 }

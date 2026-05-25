@@ -1,38 +1,80 @@
 {
-  "toolVersion": "1.0.17",
-  "releaseDate": "2026-05-22",
+  "toolVersion": "1.0.25",
+  "releaseDate": "2026-05-24",
   "releaseChannel": "stable",
   "domain": "omdp39.io",
-  "canonicalDomain": "https://omdp39.io",
+  "canonicalDomain": "https://omdp39.io/",
+  "productName": "OmegaShares",
+  "siteVersion": "1.0.25",
+  "releaseVersion": "1.0.25",
+  "webUiVersion": "1.0.25",
   "omdp39ShareFormat": "v1",
+  "protocolVersion": "v1",
   "shareFormatVersion": 1,
   "checksum": "22-bit truncated HMAC-SHA256 with public DP39 domain key; error detection, not authentication",
   "base24": "Rev 3.0 (alphabet 0123456789ABCDEFGHJKMNPR; Q not used)",
+  "supportedMnemonicWordCounts": [
+    12,
+    24
+  ],
+  "webUiSeedLengths": "12 and 24 words only",
   "offlineArtifact": {
-    "path": "downloads/omdp39-tool-v1.0.17-offline.html",
+    "path": "downloads/omdp39-tool-v1.0.25-offline.html",
     "legacyPath": "downloads/omdp39-tool-offline.html",
-    "sha256": "3b1f5927d0a3995edc22676b60871dcf970841286e428bdc4c9bdad7f2bb073c",
-    "sizeBytes": 4988517
+    "sha256": "17f185105e89321efedb9870a20600ede891e4661c5f781ca575e4d83a66791c",
+    "sizeBytes": 473183,
+    "signedArtifactVersion": "1.0.25",
+    "websiteReleaseVersion": "1.0.25",
+    "supportedMnemonicWordCounts": [
+      12,
+      24
+    ]
   },
   "signature": {
     "status": "signed",
-    "type": "minisign",
-    "publicKeyId": "CE619AFD07776B55",
-    "planned": "PGP or minisign release signatures and a persistent public signing key"
+    "tool": "minisign",
+    "artifactPath": "downloads/omdp39-tool-v1.0.25-offline.html",
+    "signaturePath": "downloads/omdp39-tool-v1.0.25-offline.html.minisig",
+    "publicKeyPath": "downloads/omdp39-release-signing.pub",
+    "publicKeyId": "16EDBB5EF4390FF6",
+    "privateKeyPublished": false,
+    "note": "The v1.0.25 offline artifact was signed with the OmegaSoftwareLabs minisign release key. The private key is not included in the website package."
   },
   "source": {
-    "gitTag": "v1.0.17",
-    "commit": "pending",
-    "reproducibleBuild": "pending"
+    "repositoryStatus": "private",
+    "externalReleaseRepository": "not integrated in this release",
+    "releaseMetadataSource": "omdp39.io"
   },
   "documentation": {
-    "security": "SECURITY.md",
-    "specification": "docs/specification.md",
-    "limitations": "docs/known-limitations.md"
+    "security": "security.html",
+    "specification": "specification.html",
+    "changelog": "changelog.html",
+    "testVectors": "test-vectors.html",
+    "releaseMatrix": "security.html#release-matrix"
   },
-  "notes": "v1.0.17 features the completely self-contained offline HTML tool with the Go WASM runtime embedded as Base64. This enables secure, high-performance offline share generation and secret recovery directly inside a standalone file, fully signed and verifiable using minisign.",
-  "productName": "OmegaShares",
-  "siteVersion": "1.0.17",
+  "notes": "v1.0.25 publishes a newly signed standalone offline artifact aligned with the current public Web UI scope: 12-word and 24-word BIP39 seed phrases. External release repository metadata remains intentionally omitted until hash, signature and artifact provenance are fully synchronized.",
   "infoPage": "omdp39.html",
-  "releaseVersion": "1.0.17"
+  "offlineArtifactVersion": "1.0.25",
+  "cryptoCoreVersion": "web-js-reference-signed-artifact-1.0.25; documentation-and-test-vectors-1.0.25",
+  "versionMatrix": {
+    "webUiVersion": "1.0.25",
+    "signedOfflineArtifactVersion": "1.0.25",
+    "shareFormatVersion": "v1",
+    "cryptoCoreVersion": "web-js-reference-signed-artifact-1.0.25; docs/test-vectors 1.0.25",
+    "base24Version": "Rev 3.0",
+    "checksum": "22-bit public checksum; error detection, not authentication",
+    "releaseMetadata": "omdp39.io only; external release metadata not integrated in this release"
+  },
+  "testVectors": {
+    "base24": "test-vectors/base24.json",
+    "recoverySmoke": "test-vectors/recovery-ui-smoke.json",
+    "deterministicSplit": "test-vectors/deterministic-split-v1.json",
+    "negativeCases": "test-vectors/negative-cases.json",
+    "validationScript": "scripts/check-test-vectors.mjs"
+  },
+  "domainPolicy": {
+    "canonical": "https://omdp39.io/",
+    "mirrors": "none documented in this release",
+    "alternativeDomains": "must 301/308 redirect to canonical or be explicitly listed as official mirrors"
+  }
 }

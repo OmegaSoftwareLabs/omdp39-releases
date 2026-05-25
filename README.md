@@ -6,7 +6,7 @@ Welcome to the official, public release and verification repository for **OMDP39
 
 ## 💡 What is OMDP39?
 
-**OMDP39** is a secure, decentralized cryptographic tool implementing **Shamir's Secret Sharing** scheme over the prime field **GF(211)**. It is custom-tailored to securely split standard **BIP39 mnemonics** (12, 15, 18, 21, or 24 words) into multiple distinct recovery shares. 
+**OMDP39** is a secure, decentralized cryptographic tool implementing **Shamir's Secret Sharing** scheme over the prime field **GF(2^11)**. It is custom-tailored to securely split standard **BIP39 mnemonics** (12 or 24 words) into multiple distinct recovery shares. 
 
 With OMDP39:
 - You can split your mnemonic into $n$ shares with a recovery threshold of $t$.

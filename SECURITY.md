@@ -1,21 +1,20 @@
 # Security Policy
 
-At **OmegaSoftwareLabs**, we take the security and integrity of our cryptographic tools and systems extremely seriously. 
+Please report vulnerabilities privately to dennis@cundw.io.
 
-## Reporting a Vulnerability
+Do not include real seeds, private keys, wallet files, customer data, or other sensitive material in reports.
 
-If you believe you have discovered a security vulnerability, please report it privately to:
+Helpful information:
 
-**[security@omdp39.io](mailto:security@omdp39.io)**
+- affected URL
+- short description
+- reproducible steps
+- browser and operating system version
+- screenshots without sensitive data
 
-Please do not disclose vulnerabilities publicly before OmegaSoftwareLabs has investigated and responded. We ask that you maintain confidentiality and allow us a reasonable time to patch the vulnerability before public disclosure.
+Scope:
 
----
-
-## Scope
-
-The following items are within scope for security evaluations and vulnerability disclosure:
-- **OMDP39 web tool**
-- **OMDP39 offline release artifacts**
-- **OMDP39 verification files**
-- **OMDP39 documentation**
+- OMDP39 web tool
+- OMDP39 offline HTML release
+- OMDP39 release artifacts
+- OMDP39 share format documentation

@@ -1,21 +1,21 @@
-# Known Limitations & Security Considerations
+# Known Limitations
 
-While the OMDP39 protocol is mathematically secure and boasts zero-knowledge leakage when splits are executed correctly, users must adhere to strict operational security rules to protect the integrity of their secrets.
+## Public checksum is not authentication
 
----
+The current 22-bit checksum helps detect accidental transcription, engraving, or reading errors. It is not a cryptographic authentication mechanism against malicious manipulation because the checksum domain key is public.
 
-## 1. Operating Environment
-* **Web Browser Environment**: Running the HTML tool inside a browser connected to the Internet poses risks of malware, malicious browser extensions, or swap memory logging.
-* **Mitigation**: Always download the standalone `omdp39-tool-vX.Y.Z-offline.html` file, copy it to an **air-gapped, offline system** (e.g., via a clean USB drive), and run it locally in an isolated environment.
+## Browser execution
 
----
+The web tool runs in the browser. For real seed material, prefer the verified offline HTML file on a trusted, disconnected device.
 
-## 2. Threshold Considerations
-* **Math Bound**: The scheme limits threshold configurations to $2 \le t \le n \le 63$.
-* **Loss Risk**: If fewer than $t$ shares are available, mathematically zero information about the secret can be recovered. Ensure shares are securely stored in distinct physical geographic locations.
+## JavaScript memory
 
----
+JavaScript cannot reliably zeroize strings or memory in the same way as low-level native code.
 
-## 3. Physical Security
-* Never print or store shares on network-connected printers or cloud services.
-* Write down or store shares on offline media (e.g., metal backup plates or specialized paper logs).
+## Clipboard risk
+
+Clipboard use may expose sensitive material to local apps, browser extensions, or clipboard managers.
+
+## Public Release auf omdp39.io
+
+An external public release repository is not integrated in this website release until its artifacts, signatures and hashes are fully synchronized.

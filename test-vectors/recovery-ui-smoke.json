@@ -1,0 +1,31 @@
+{
+  "name": "OMDP39 UI recovery smoke test vectors",
+  "version": "1.0.24",
+  "shareFormat": "v1",
+  "warning": [
+    "Dummy data only. Never use real seed material in public test vectors.",
+    "This file is intended for UI/recovery smoke tests, not for deterministic split compatibility."
+  ],
+  "vectors": [
+    {
+      "name": "12-word dummy seed, 3-of-5 recovery",
+      "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
+      "sharesTotal": 5,
+      "threshold": 3,
+      "sharesUsed": [
+        "celery wheat keep vague army muffin mean robot thumb fly zebra trophy royal enemy turn benefit decorate aerobic client abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon",
+        "celery wheat keep vague around gravity impulse cluster bracket tag certain speed tone print clinic blouse visit whip defense abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon",
+        "celery wheat keep vague around warm winner nuclear wing luggage surface delay flight tobacco sea artist soccer much point abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon"
+      ],
+      "expectedRecoveredMnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
+      "notes": [
+        "These shares were generated from the dummy seed for UI smoke testing.",
+        "Use any threshold-valid subset from the same set to test recovery."
+      ]
+    }
+  ],
+  "supportedMnemonicWordCounts": [
+    12,
+    24
+  ]
+}
